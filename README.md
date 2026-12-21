@@ -131,6 +131,26 @@ I'm an Informatics student passionate about software development, especially bui
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 
+
+## 📊 Contributions
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/RolandoGuZz/RolandoGuZz/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/RolandoGuZz/RolandoGuZz/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    width="100%"
+    src="https://raw.githubusercontent.com/RolandoGuZz/RolandoGuZz/output/github-contribution-grid-snake.svg"
+    alt="GitHub Contribution Snake"
+  />
+</picture>
+
+
 <h2 align="center">🤝 Contact Me</h2>
 
 <p align="center">
