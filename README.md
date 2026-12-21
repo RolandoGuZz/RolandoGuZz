@@ -26,58 +26,67 @@ I'm an Informatics student passionate about software development, especially bui
 - 🤝 Open to collaborating on interesting projects and learning from other developers.
 
 
+
 <h2 align="left">🚀 Featured Projects</h2>
 
-<table align="center">
+<table width="100%">
   <tr>
-    <td width="50%">
-      <h3 align="center">Stocky</h3>
+    <td width="50%" valign="top">
+      <h3 align="center">📱 Stocky</h3>
       <p align="center">
-        Pantry management application focused on tracking food expiration dates and reducing food waste.
+        Pantry management application designed to track food expiration dates and help reduce food waste.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
         <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
       </p>
       <p align="center">
-        <a href="https://github.com/RolandoGuZz">
+        <a href="https://github.com/RolandoGuZz/Flutter_Stocky">
           <img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
       </p>
     </td>
-    <td width="50%">
-      <h3 align="center">HeraGuard</h3>
+    <td width="50%" valign="top">
+      <h3 align="center">🛡️ HeraGuard</h3>
       <p align="center">
-        Mobile application designed to support older adults through medication reminders and daily assistance.
+        A mobile application designed to support older adults through medication reminders and daily assistance.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+        <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
       </p>
       <p align="center">
-        <a href="https://github.com/RolandoGuZz">
-          <img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+        <a href="https://github.com/HeraGuard/heraguard-frontend">
+          <img src="https://img.shields.io/badge/Frontend-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+        </a>
+        <a href="https://github.com/HeraGuard/heraguard-backend">
+          <img src="https://img.shields.io/badge/Backend-1E40AF?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
       </p>
     </td>
   </tr>
   <tr>
-    <td colspan="2">
-      <h3 align="center">Wizer</h3>
+    <td colspan="2" valign="top">
+      <h3 align="center">🎓 Wizer</h3>
       <p align="center">
-        Educational platform focused on class management and user role administration.
+        An educational platform focused on class management and user role administration.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Web_Development-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white"/>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+        <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
       </p>
       <p align="center">
-        <a href="https://github.com/RolandoGuZz">
-          <img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+        <a href="https://github.com/Wizer-App/wizer-frontend">
+          <img src="https://img.shields.io/badge/Frontend-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+        </a>
+        <a href="https://github.com/Wizer-App/wizer-backend">
+          <img src="https://img.shields.io/badge/Backend-1E40AF?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
       </p>
     </td>
   </tr>
 </table>
+
 
 
 ## 🛠️ Tech Stack
@@ -117,11 +126,12 @@ I'm an Informatics student passionate about software development, especially bui
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 
-<h2 align="center">🤝 Let's Connect!</h2>
+<h2 align="center">🤝 Contact Me</h2>
 
 <p align="center">
   I'm always open to discussing new projects, collaboration opportunities and ideas.
@@ -130,5 +140,8 @@ I'm an Informatics student passionate about software development, especially bui
 <p align="center">
   <a href="https://github.com/RolandoGuZz">
     <img src="https://img.shields.io/badge/GitHub-1E40AF?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/rolando-abimael-chompa-guzm%C3%A1n-075455426/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
