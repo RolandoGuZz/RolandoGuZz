@@ -1,11 +1,9 @@
-
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2563EB,100:0EA5E9&reversal=true" />
 </div>
 
 <h3 align="center">
-  Hi, I'm Rolando Guzmán
-  <img src="https://media.giphy.com/media/hvRJZsRia7z/giphy.gif" width="28">
+  Hi, I'm Rolando Guzmán 👋
 </h3>
 
 <p align="center">
@@ -24,7 +22,6 @@ I'm an Informatics student passionate about software development, especially bui
 - ☁️ Interested in cloud technologies, backend development and scalable applications.
 - 🔍 Constantly exploring new technologies and improving my development skills.
 - 🤝 Open to collaborating on interesting projects and learning from other developers.
-
 
 
 <h2 align="left">🚀 Featured Projects</h2>
@@ -88,7 +85,6 @@ I'm an Informatics student passionate about software development, especially bui
 </table>
 
 
-
 ## 🛠️ Tech Stack
 
 #### 💻 Programming Languages
@@ -129,7 +125,6 @@ I'm an Informatics student passionate about software development, especially bui
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
 
 
 ## 📊 Contributions
